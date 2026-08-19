@@ -12,9 +12,9 @@
       "localizedDescription": "Demo app compiled from Kotine's PhoneKit syntax: a slider sets vibration power and a button toggles continuous Core Haptics vibration on/off.",
       "versions": [
         {
-          "version": "1.0",
-          "date": "2026-08-19T05:37:00Z",
-          "localizedDescription": "Continuous single-player vibration (no more restart-every-100ms gaps), max default power, Forever loop fixed to use .task instead of onAppear+Task.",
+          "version": "1.1",
+          "date": "2026-08-19T06:22:00Z",
+          "localizedDescription": "Continuous single-player vibration, stopVibrate() wired up, Forever loop fixed to use .task. Also fixes the app's own version number never actually changing between builds (xcodegen regenerates Info.plist from project.yml, ignoring the hand-written plist), which was why 'Update' never showed up here before.",
           "downloadURL": "https://esarahamanovic-arch.github.io/livecontainer-ipa/PhoneKitApp.ipa",
           "size": 17138
         }
