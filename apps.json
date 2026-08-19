@@ -1,0 +1,40 @@
+{
+  "name": "Kotine IPA Drop",
+  "identifier": "com.kotine.ipadrop",
+  "subtitle": "Test builds from the Kotine/PhoneKit toolchain",
+  "description": "A small personal source for installing Kotine/PhoneKit test builds directly through the app's source picker.",
+  "apps": [
+    {
+      "name": "PhoneKitApp",
+      "bundleIdentifier": "com.kotine.phonekitapp",
+      "developerName": "esa",
+      "subtitle": "PhoneKit vibration slider/toggle demo",
+      "localizedDescription": "Demo app compiled from Kotine's PhoneKit syntax: a slider sets vibration power and a button toggles continuous Core Haptics vibration on/off.",
+      "versions": [
+        {
+          "version": "1.0",
+          "date": "2026-08-19T05:37:00Z",
+          "localizedDescription": "Continuous single-player vibration (no more restart-every-100ms gaps), max default power, Forever loop fixed to use .task instead of onAppear+Task.",
+          "downloadURL": "https://esarahamanovic-arch.github.io/livecontainer-ipa/PhoneKitApp.ipa",
+          "size": 17138
+        }
+      ]
+    },
+    {
+      "name": "LiveContainer",
+      "bundleIdentifier": "com.bloxtin.livecontainer",
+      "developerName": "esa",
+      "subtitle": "Sandbox fork with CIT (animated-QR transfer)",
+      "localizedDescription": "This fork adds a CIT scan screen (toolbar QR icon) for animated-QR file transfer from the local sender webpage, in addition to upstream LiveContainer functionality.",
+      "versions": [
+        {
+          "version": "3.8.6",
+          "date": "2026-08-18T15:00:00Z",
+          "localizedDescription": "Adds CIT (Cryptographic Info Transmit): scan a looping QR sequence from cit/sender.html to install an IPA without network transfer.",
+          "downloadURL": "https://esarahamanovic-arch.github.io/livecontainer-ipa/LiveContainer.ipa",
+          "size": 7280576
+        }
+      ]
+    }
+  ]
+}
